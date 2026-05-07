@@ -1,8 +1,10 @@
 ## 👋 I'm Lucas
 
-I'm an undergraduate student at McMaster University for computer science.
+I'm an undergraduate student at McMaster University for Computer Science.
 
 My latest focus is exploring simple linear neural networks for regression and classification tasks using PyTorch.
+
+This summer, I am interning as a Software Engineer at [Dishon Limited](https://www.dishoncnc.com/).
 
 Email me:
 hello at lucaszheng dot net
