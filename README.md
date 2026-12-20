@@ -2,9 +2,9 @@
 
 I'm an undergraduate student at McMaster University for Computer Science.
 
-My latest focus is exploring simple linear neural networks for regression and classification tasks using PyTorch.
+Currently, I am working as a Software Engineer part-time at [Dishon Limited](https://www.dishoncnc.com/).
 
-This fall, I am working as a Software Developer part-time at [Dishon Limited](https://www.dishoncnc.com/).
+I'm also interning at [IBM](https://ibm.com) as a Data Scientist.
 
 Email me:
 hello at lucaszheng dot net
